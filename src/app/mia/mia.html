@@ -604,15 +604,14 @@
         <!-- Image -->
         <div class="mt-16">
             <div class="w-full rounded-[28px] bg-[#F0F0F0] flex items-center justify-center overflow-hidden">
-                <video muted autoplay loop class="w-full h-full">
+                <video #miaVideo autoplay muted loop playsinline preload="auto" class="w-full h-full">
                     <source src="{{miaPrototypeVideo}}" type="video/mp4" />
                     Your browser does not support the video tag.
                 </video>
             </div>
         </div>
 
-        <a href="{{miaPrototypeLink}}"
-            target="_blank"
+        <a href="{{miaPrototypeLink}}" target="_blank"
             class="group rounded-full flex flex-col transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer border border-mia-pink mt-10 w-fit mx-auto text-center py-2 px-4">
             <span
                 class="transition-colors duration-300 group-hover:text-white font-[Poppins] text-[18px] text-mia-pink">

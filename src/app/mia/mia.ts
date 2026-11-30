@@ -1,4 +1,4 @@
-import { Component, signal } from '@angular/core';
+import { Component, ElementRef, signal, ViewChild } from '@angular/core';
 import { Footer } from '../footer/footer';
 
 @Component({
@@ -56,5 +56,14 @@ export class Mia {
   prevSlide() {
     this.currentSlide =
       (this.currentSlide - 1 + this.slides.length) % this.slides.length;
+  }
+
+  @ViewChild('miaVideo') video!: ElementRef<HTMLVideoElement>;
+
+  ngAfterViewInit() {
+    const video = this.video.nativeElement;
+
+    video.muted = true; // important for autoplay
+    video.play().catch(err => console.error(err));
   }
 }
