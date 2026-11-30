@@ -11,25 +11,26 @@ import { Footer } from '../footer/footer';
 })
 export class Home {
 
-  protected readonly title = signal('babli-portfolio');
-  protected readonly linkedInLink = signal('https://www.linkedin.com/in/shreya-dey-89110b17b?utm_source=share_via&utm_content=profile&utm_medium=member_android');
-  protected readonly resumeLink = signal('');
-  protected readonly about_profile = signal('header_profile.jpg');
-  protected readonly about_pin = signal('header_pin.svg');
-  protected readonly about_arrow = signal('header_arrow.svg');
-  protected readonly previously = signal('uptye.png');
-  protected readonly currently = signal('keypr.png');
-  protected readonly work_card1 = signal('work-card1.jpg');
-  protected readonly gallery_1 = signal('gallery-1.svg');
-  protected readonly gallery_2 = signal('gallery-2.svg');
-  protected readonly gallery_3 = signal('gallery-3.svg');
-  protected readonly gallery_4 = signal('gallery-4.svg');
-  protected readonly gallery_5 = signal('gallery-5.svg');
-  protected readonly gallery_6 = signal('gallery-6.svg');
-  protected readonly bts1 = signal('bts-1.svg');
-  protected readonly bts2 = signal('bts-2.svg');
-  protected readonly bts3 = signal('bts-3.svg');
-  protected readonly bts4 = signal('bts-4.svg');
+  protected readonly title = 'babli-portfolio';
+  protected readonly linkedInLink = 'https://www.linkedin.com/in/shreya-dey-89110b17b?utm_source=share_via&utm_content=profil&utm_medium=member_android';
+  protected readonly resumeLink = 'https://docs.google.com/document/d/1EfoNi8O8nayJKVQbQyuvFfbfraulWI2s/edit?usp=sharing&ouid=111748695241714160162&rtpof=true&sd=true';
+  protected readonly about_profile = 'header_profile.jpg';
+  protected readonly about_pin = 'header_pin.svg';
+  protected readonly about_arrow = 'header_arrow.svg';
+  protected readonly previously = 'uptye.png';
+  protected readonly currently = 'keypr.png';
+  protected readonly work_card1 = 'work-card1.jpg';
+  protected readonly gallery_1 = 'gallery-1.svg';
+  protected readonly gallery_2 = 'gallery-2.svg';
+  protected readonly gallery_3 = 'gallery-3.svg';
+  protected readonly gallery_4 = 'gallery-4.svg';
+  protected readonly gallery_5 = 'gallery-5.svg';
+  protected readonly gallery_6 = 'gallery-6.svg';
+  protected readonly bts1 = 'bts-1.svg';
+  protected readonly bts2 = 'bts-2.svg';
+  protected readonly bts3 = 'bts-3.svg';
+  protected readonly bts4 = 'bts-4.svg';
+  protected readonly miaBanner = 'mia_banner.svg';
 
   activeSection = signal('about');
 

@@ -8,17 +8,20 @@ import { Footer } from '../footer/footer';
   styleUrl: './mia.css',
 })
 export class Mia {
-  protected readonly miaSlider1Img1 = signal('mia-slider1-1.svg');
-  protected readonly miaSlider1Img2 = signal('mia-slider1-2.svg');
-  protected readonly miaSlider2Img1 = signal('mia-slider2-1.svg');
-  protected readonly miaSlider2Img2 = signal('mia-slider2-2.svg');
-  protected readonly miaSlider3Img1 = signal('mia-slider3-1.svg');
-  protected readonly miaSlider3Img2 = signal('mia-slider3-2.svg');
-  protected readonly miaPart4Phone = signal('mia-part4-phone.svg');
-  protected readonly floatingAppIcon1 = signal('floating-app-icon1.svg');
-  protected readonly floatingAppIcon2 = signal('floating-app-icon2.svg');
-  protected readonly handNotes = signal('hand-notes.svg');
-  
+  protected readonly miaSlider1Img1 = 'mia-slider1-1.svg';
+  protected readonly miaSlider1Img2 = 'mia-slider1-2.svg';
+  protected readonly miaSlider2Img1 = 'mia-slider2-1.svg';
+  protected readonly miaSlider2Img2 = 'mia-slider2-2.svg';
+  protected readonly miaSlider3Img1 = 'mia-slider3-1.svg';
+  protected readonly miaSlider3Img2 = 'mia-slider3-2.svg';
+  protected readonly miaPart4Phone = 'mia-part4-phone.svg';
+  protected readonly floatingAppIcon1 = 'floating-app-icon1.svg';
+  protected readonly floatingAppIcon2 = 'floating-app-icon2.svg';
+  protected readonly handNotes = 'hand-notes.svg';
+  protected readonly miaBanner = 'mia_banner.svg';
+  protected readonly miaPrototypeVideo = 'mia_prototype.mp4';
+  protected readonly miaPrototypeLink = 'https://www.figma.com/proto/ky6ehWzKFGmecPPoFZ1FwD/Portfolio?node-id=90-14818&t=LGjVeyia6C7pNoMj-0&scaling=scale-down&content-scaling=fixed&page-id=89%3A16&starting-point-node-id=90%3A40685';
+
   currentSlide = 0;
 
   slides = [
@@ -26,22 +29,22 @@ export class Mia {
       title: 'Discover',
       description:
         'Help is there when you need it, without interrupting the conversation.',
-      image1: this.miaSlider1Img1(),
-      image2: this.miaSlider1Img2()
+      image1: this.miaSlider1Img1,
+      image2: this.miaSlider1Img2
     },
     {
       title: 'Ask',
       description:
         "Users don't need to learn prompts. They simply ask MIA the way they'd ask a friend.",
-      image1: this.miaSlider2Img1(),
-      image2: this.miaSlider2Img2()
+      image1: this.miaSlider2Img1,
+      image2: this.miaSlider2Img2
     },
     {
       title: 'Act',
       description:
         'Suggestions turn existing compatibility signals into something users can actually act on.',
-      image1: this.miaSlider3Img1(),
-      image2: this.miaSlider3Img2()
+      image1: this.miaSlider3Img1,
+      image2: this.miaSlider3Img2
     }
   ];
 
