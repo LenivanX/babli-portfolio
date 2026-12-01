@@ -19,8 +19,10 @@ export class Mia {
   protected readonly floatingAppIcon2 = 'floating-app-icon2.svg';
   protected readonly handNotes = 'hand-notes.svg';
   protected readonly miaBanner = 'mia_banner.svg';
+  protected readonly miaSlideArrow = 'mia-slide-arrow.svg';
   protected readonly miaPrototypeVideo = 'mia_prototype.mp4';
   protected readonly miaPrototypeLink = 'https://www.figma.com/proto/ky6ehWzKFGmecPPoFZ1FwD/Portfolio?node-id=90-14818&t=LGjVeyia6C7pNoMj-0&scaling=scale-down&content-scaling=fixed&page-id=89%3A16&starting-point-node-id=90%3A40685';
+  protected readonly miaSectionPaddingTop = 'py-20';
 
   currentSlide = 0;
 
