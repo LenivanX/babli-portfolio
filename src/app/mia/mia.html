@@ -1,5 +1,5 @@
 <div class="w-full mx-auto scroll-smooth">
-    <section id="hero" class="w-[1200px] mx-auto py-24">
+    <section id="hero" class="w-[1200px] mx-auto {{miaSectionPaddingTop}}">
 
         <!-- Header -->
         <div class="text-center">
@@ -41,7 +41,9 @@
                     </h3>
 
                     <p class="font-[Inter] mt-3 text-medium text-neutral-700">
-                        Product Manager, Engineers
+                        1 designer,
+                        4 developer,
+                        1 product manager
                     </p>
                 </div>
             </div>
@@ -67,7 +69,7 @@
 
     </section>
 
-    <section id="part1" class="w-[1200px] mx-auto py-12">
+    <section id="part1" class="w-[1200px] mx-auto {{miaSectionPaddingTop}}">
 
         <!-- Section Label -->
         <div class="">
@@ -148,7 +150,7 @@
 
     </section>
 
-    <section id="part2" class="bg-[#171717] text-white px-20 py-24">
+    <section id="part2" class="bg-[#171717] text-white px-20 {{miaSectionPaddingTop}}">
         <div class="w-[1200px] mx-auto">
 
             <!-- Section Label -->
@@ -175,37 +177,37 @@
 
             <!-- SLIDER -->
 
-            <div class="bg-white rounded-4xl pb-8 px-8 max-w-4xl mx-auto relative my-24 w-[1000px] h-[700px]">
+            <div class="bg-white rounded-4xl pb-8 px-8 max-w-4xl mx-auto relative mt-24 w-[1000px] h-[700px]">
                 <div class="flex items-center gap-4 h-full">
                     <!-- Left Arrow -->
                     <button (click)="prevSlide()"
-                        class="font-[Poppins] font-bold text-[40px] text-black w-15 h-15 rounded-full bg-[#F0F0F0] hover:bg-neutral-200 flex items-center justify-center transition mt-40">
-                        &lt;
+                        class="font-[Poppins] font-bold text-[40px] text-black w-15 h-15 rounded-full bg-[#F0F0F0] hover:bg-neutral-200 flex items-center justify-center transition mt-40 hover:cursor-pointer">
+                        <img src="{{miaSlideArrow}}" alt="" />
                     </button>
 
                     <!-- Animated Content -->
-                    <div class="flex-1">
-                        <!-- Header -->
-                        <div class="text-center m-8">
-                            <h3 class="text-black text-[24px] font-semibold font-[Poppins]">
-                                {{ slides[currentSlide].title }}
-                            </h3>
+                    <div class="overflow-hidden flex-1">
 
-                            <p class="text-[16px] text-black mt-2 max-w-90 mx-auto font-[Inter] font-normal">
-                                {{ slides[currentSlide].description }}
-                            </p>
-                        </div>
+                        <div class="flex transition-transform duration-600 ease-in-out"
+                            [style.transform]="'translateX(-' + currentSlide * 100 + '%)'">
 
-                        <!-- Images -->
-                        <div class="flex justify-center gap-15">
+                            @for(slide of slides; track $index) {
+                            <div class="min-w-full">
 
-                            <div class="bg-[#F0F0F0] py-5 rounded-4xl">
-                                <img [src]="slides[currentSlide].image1" class="w-75 h-100 object-contain" alt="">
+                                <div class="text-center m-8">
+                                    <h3 class="text-black text-[24px] font-semibold font-[Poppins]">{{ slide.title }}
+                                    </h3>
+                                    <p class="text-[16px] text-black mt-2 max-w-90 mx-auto font-[Inter] font-normal">{{
+                                        slide.description }}</p>
+                                </div>
+
+                                <div class="flex justify-center gap-15">
+                                    <img [src]="slide.image1">
+                                    <img [src]="slide.image2">
+                                </div>
+
                             </div>
-
-                            <div class="bg-[#F0F0F0] py-5 rounded-4xl">
-                                <img [src]="slides[currentSlide].image2" class="w-75 h-100 object-contain" alt="">
-                            </div>
+                            }
 
                         </div>
 
@@ -213,8 +215,8 @@
 
                     <!-- Right Arrow -->
                     <button (click)="nextSlide()"
-                        class="font-[Poppins] font-bold text-[40px] text-black w-15 h-15 rounded-full bg-[#F0F0F0] hover:bg-neutral-200 flex items-center justify-center transition mt-40">
-                        >
+                        class="font-[Poppins] font-bold text-[40px] text-black w-15 h-15 rounded-full bg-[#F0F0F0] hover:bg-neutral-200 flex items-center justify-center transition mt-40 hover:cursor-pointer">
+                        <img src="{{miaSlideArrow}}" alt="" class="rotate-180" />
                     </button>
 
                 </div>
@@ -224,7 +226,7 @@
         </div>
     </section>
 
-    <section id="part3" class="w-[1200px] mx-auto px-16 py-24">
+    <section id="part3" class="w-[1200px] mx-auto px-16 {{miaSectionPaddingTop}}">
         <!-- Section Label -->
         <p class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
             3. Research
@@ -386,7 +388,7 @@
         </div>
     </section>
 
-    <section id="part4" class="w-[1200px] mx-auto px-12 py-24">
+    <section id="part4" class="w-[1200px] mx-auto px-12 {{miaSectionPaddingTop}}">
 
         <!-- Section Label -->
         <p class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
@@ -490,7 +492,7 @@
 
     </section>
 
-    <section id="part5" class="w-[1200px] mx-auto py-12">
+    <section id="part5" class="w-[1200px] mx-auto {{miaSectionPaddingTop}}">
 
         <!-- Section Label -->
         <div class="">
@@ -572,7 +574,7 @@
         <div class="mt-24"><img src={{handNotes}} alt=""></div>
     </section>
 
-    <section id="part6" class="w-[1200px] mx-auto py-12">
+    <section id="part6" class="w-[1200px] mx-auto {{miaSectionPaddingTop}}">
         <!-- Section Label -->
         <div class="">
             <span class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
