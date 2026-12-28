@@ -1,0 +1,434 @@
+<div class="w-full mx-auto scroll-smooth">
+    <section id="hero" class="w-[1200px] mx-auto {{keyprSectionPaddingTop}}">
+
+        <!-- Header -->
+        <div class="text-center">
+            <h1 class="text-[45px] font-[Poppins] font-medium tracking-tight">
+                Keypr: making signing up feel less like a chore
+            </h1>
+
+            <p class="mt-4 font-[Inter] text-lg text-neutral-700 max-w-xl mx-auto">
+                Redesigning a lengthy sign-up experience, so getting started feels effortless instead of overwhelming.
+            </p>
+        </div>
+
+        <!-- Hero Image -->
+        <div class="mt-16">
+            <div class="w-full h-[600px] rounded-[28px] bg-[#F0F0F0] flex items-center justify-center overflow-hidden">
+                <img src="" alt="">
+            </div>
+        </div>
+
+        <!-- Details -->
+        <div class="mt-20 grid grid-cols-12 gap-16">
+
+            <!-- Left -->
+            <div class="col-span-6">
+                <div>
+                    <h3 class="font-[Poppins] font-semibold text-xl">
+                        Role
+                    </h3>
+
+                    <p class="font-[Inter] mt-3 text-medium text-neutral-700">
+                        Sole UX/UI Designer
+                    </p>
+                </div>
+
+                <div class="mt-12">
+                    <h3 class="font-[Poppins] font-semibold text-xl">
+                        Team
+                    </h3>
+
+                    <p class="font-[Inter] mt-3 text-medium text-neutral-700">
+                        Sole UX/UI Designer
+                    </p>
+                </div>
+            </div>
+
+            <!-- Right -->
+            <div class="col-span-6 space-y-8">
+                <p class="font-[Inter] text-neutral-700 leading-relaxed">
+                    As the sole designer, I worked closely with product managers and
+                    engineers to translate product requirements into a clear,
+                    user-focused design direction for Mia.
+                </p>
+
+                <p class="font-[Inter] text-neutral-700 leading-relaxed">
+                    I owned the end-to-end design process, from defining user flows and
+                    interaction patterns to designing the interface, prototyping AI
+                    conversations, testing edge cases, and preparing developer handoffs
+                    to ensure the experience translated smoothly from design to
+                    production.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="part1" class="w-[1200px] mx-auto {{keyprSectionPaddingTop}}">
+
+        <!-- Section Label -->
+        <div class="">
+            <span class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
+                1. Problem Statement
+            </span>
+        </div>
+
+        <!-- Heading -->
+        <div class="mt-6">
+            <h1 class="font-[Poppins] text-[64px] tracking-tight font-normal">
+                <span class="italic text-mia-pink font-medium">
+                    2 in 3 users
+                </span>
+                dropped off before seeing the app.
+            </h1>
+        </div>
+
+        <!-- Description -->
+        <div class="mt-10">
+            <p class="font-[Inter] text-[20px] leading-tight">
+                People downloaded Keypr ready to explore, not to complete a lengthy checklist. Asking for multiple
+                photos and a live face scan right at the door created too much friction too soon. "Keep the platform
+                safe" is important. Letting people experience the product before asking for heavy commitment is even
+                more important.
+            </p>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid grid-cols-3 gap-8 mt-20">
+
+            <!-- Card 1 -->
+            <div class="group font-[Inter] bg-[#F9F9F9] rounded-3xl px-8 py-12 text-center min-h-55 flex flex-col
+            justify-center transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer">
+                <span
+                    class="text-mia-pink uppercase tracking-[0.2em] text-[12px] mb-3 transition-colors duration-300 group-hover:text-white">
+                    The Problem
+                </span>
+
+                <p class="text-[14px] w-55 mx-auto transition-colors duration-300 group-hover:text-white">
+                    A lengthy flow with upfront face scans and multi-photo demands asked for too much effort too early.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div
+                class="group font-[Inter] bg-[#F9F9F9] rounded-3xl px-8 py-12 text-center min-h-55 flex flex-col justify-center transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer">
+                <span
+                    class="text-mia-pink uppercase tracking-[0.2em] text-[12px] mb-3 transition-colors duration-300 group-hover:text-white">
+                    The solution
+                </span>
+
+                <p class="text-[14px] w-70 mx-auto transition-colors duration-300 group-hover:text-white">
+                    <span class="font-bold">A lighter, progressive onboarding flow</span>
+                    That trims down steps, removes mandatory early face verification, and lowers initial photo pressure
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="group font-[Inter] bg-[#F9F9F9] rounded-3xl px-8 py-12 text-center min-h-55 flex flex-col
+            justify-center transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer">
+                <span
+                    class="text-mia-pink uppercase tracking-[0.2em] text-[12px] mb-3 transition-colors duration-300 group-hover:text-white">
+                    The principle
+                </span>
+
+                <p class="text-[14px] w-55 mx-auto transition-colors duration-300 group-hover:text-white">
+                    <span class="font-bold">
+                        Explore → Trust → Commit
+                    </span>
+                    <br>
+                    Earn the user's effort after showing value.
+                </p>
+            </div>
+        </div>
+
+        <!-- Slider -->
+        <div class="w-full mt-15">
+
+            <!-- Slider Container -->
+            <div class="relative w-full overflow-hidden">
+
+                <div class="flex transition-transform duration-500 ease-in-out"
+                    [style.transform]="'translateX(-' + activeSlide * 100 + '%)'">
+
+                    <!-- Card Component 1 -->
+                    <div class="w-full shrink-0">
+                        <app-before-redesign />
+                    </div>
+
+                    <!-- Card Component 2 -->
+                    <div class="w-full shrink-0">
+                        <app-after-redesign />
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Pagination -->
+            <div class="mt-4 flex justify-center gap-2">
+
+                @for (slide of [0, 1]; track slide) {
+                <button type="button" (click)="activeSlide = slide"
+                    class="w-[93px] h-[9px] rounded-full transition-all duration-300 hover:cursor-pointer"
+                    [class.w-5]="activeSlide === slide" [class.bg-black]="activeSlide === slide"
+                    [class.w-3]="activeSlide !== slide" [class.bg-gray-300]="activeSlide !== slide"></button>
+                }
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="part2" class="w-[1200px] mx-auto {{keyprSectionPaddingTop}}">
+        <!-- Section Label -->
+        <p class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
+            2. Solution
+        </p>
+
+        <!-- Heading -->
+        <div class="mt-6 max-w-5xl">
+            <h2 class="font-[Poppins] text-[63px] tracking-tight font-normal">
+                Focused on one question per screen & pacing
+            </h2>
+        </div>
+
+        <!-- Description -->
+        <p class="mt-6 font-[Inter] text-[20px] leading-tight">
+            Stacking multiple questions and upfront barriers overwhelmed new users right at the start. Giving each
+            prompt room to breathe, and deferring heavy commitment, made finishing feel effortless.
+        </p>
+
+        <p class="mt-6 font-[Inter] text-[20px] leading-tight">
+            Continuous questions created fatigue and drop-offs.
+            Single-focus screens, broken up by fresh, motivating transition screens, kept users moving forward.
+        </p>
+
+        <div class="mt-15">
+
+            <!-- Top: Three Phone Screens -->
+            <div class="w-full bg-[#f1f1f1] rounded-[20px]
+           px-8 py-6 flex items-center justify-center">
+                <img src="{{keyprSection2TopPhone1}}" alt="Three onboarding screens"
+                    class="h-[520px] object-contain mx-5" />
+                <img src="{{keyprSection2TopPhone2}}" alt="Three onboarding screens"
+                    class="h-[520px] object-contain mx-5" />
+                <img src="{{keyprSection2TopPhone3}}" alt="Three onboarding screens"
+                    class="h-[520px] object-contain mx-5" />
+            </div>
+
+            <!-- Bottom: Two Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+
+                <!-- Left Card 1 -->
+                <div>
+                    <div class="bg-[#f1f1f1] rounded-[20px] aspect-square flex items-center justify-center p-20">
+                        <img src="{{keyprSection2BottomLeft1}}" alt="Lifestyle and personal details screens"
+                            class="h-[430px] object-contain mx-5" />
+                        <img src="{{keyprSection2BottomLeft2}}" alt="Lifestyle and personal details screens"
+                            class="h-[430px] object-contain mx-5" />
+                    </div>
+
+                    <div class="px-1 mt-4">
+                        <h3 class="text-[14px] font-semibold text-black">
+                            Lifestyle + Personal Details
+                        </h3>
+
+                        <p class="text-[12px] leading-[15px] text-black mt-2">
+                            Personal questions made optional, letting
+                            users bypass heavy details and move on
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Right Card -->
+                <div>
+                    <div class="bg-[#f1f1f1] rounded-[20px] aspect-square flex items-center justify-center p-20">
+                        <img src="{{keyprSection2BottomRightPhone}}" alt="Photo upload screen"
+                            class="w-full h-full object-contain" />
+                    </div>
+
+                    <div class="px-1 mt-4">
+                        <h3 class="text-[14px] font-semibold text-black">
+                            1-Photo Minimum + Optional Glimpses
+                        </h3>
+
+                        <p class="text-[12px] leading-[15px] text-black mt-2">
+                            Mandatory uploads lowered from 3 photos to 1,
+                            letting users enter faster and add more later.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="part3" class="w-[1200px] mx-auto {{keyprSectionPaddingTop}}">
+
+        <!-- Section Label -->
+        <div class="">
+            <span class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
+                3. the ux decisions that mattered
+            </span>
+        </div>
+
+        <!-- Heading -->
+        <div class="mt-6">
+            <h1 class="font-[Poppins] text-[64px] tracking-tight font-normal">
+                Three
+                <span class="italic text-mia-pink font-medium">
+                    decisions
+                </span>
+                that shaped onboarding
+            </h1>
+        </div>
+
+        <!-- Cards -->
+        <div class="grid grid-cols-3 gap-8 mt-20">
+            <!-- Card 1 -->
+            <div class="group bg-[#F9F9F9] rounded-3xl px-10 py-12 min-h-55 flex flex-col
+            transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer">
+                <div
+                    class="w-12 h-12 rounded-full bg-mia-pink flex items-center justify-center font-[Inter] font-semibold text-3xl text-white group-hover:text-mia-pink group-hover:bg-white transition-colors duration-300 mb-5">
+                    1
+                </div>
+                <span
+                    class="mb-3 transition-colors duration-300 group-hover:text-white font-medium font-[Poppins] text-[20px]">
+                    Simple cards over heavy borders
+                </span>
+
+                <p class="text-[14px] transition-colors duration-300 group-hover:text-white font-[Inter]">
+                    The old screens had too many black borders, so it felt like filling out a long form. I switched to
+                    clean, simple cards so users could read and pick an option without thinking twice.
+                </p>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="group bg-[#F9F9F9] rounded-3xl px-10 py-12 min-h-55 flex flex-col
+            transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer">
+                <div
+                    class="w-12 h-12 rounded-full bg-mia-pink flex items-center justify-center font-[Inter] font-semibold text-3xl text-white group-hover:text-mia-pink group-hover:bg-white transition-colors duration-300 mb-5">
+                    2
+                </div>
+                <span
+                    class="mb-3 transition-colors duration-300 group-hover:text-white font-medium font-[Poppins] text-[20px]">
+                    Keep the momentum light
+                </span>
+
+                <p class="text-[14px] transition-colors duration-300 group-hover:text-white font-[Inter]">
+                    Asking for a face scan and three photos right at the start scared people away. Cutting it down to
+                    just one photo lets them get inside the app first, they can add the rest later.
+                </p>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="group bg-[#F9F9F9] rounded-3xl px-10 py-12 min-h-55 flex flex-col
+            transition-all duration-300 hover:bg-mia-pink hover:-translate-y-1 cursor-pointer">
+                <div
+                    class="w-12 h-12 rounded-full bg-mia-pink flex items-center justify-center font-[Inter] font-semibold text-3xl text-white group-hover:text-mia-pink group-hover:bg-white transition-colors duration-300 mb-5">
+                    3
+                </div>
+                <span
+                    class="mb-3 transition-colors duration-300 group-hover:text-white font-medium font-[Poppins] text-[20px]">
+                    AI needed its own space
+                </span>
+
+                <p class="text-[14px] transition-colors duration-300 group-hover:text-white font-[Inter]">
+                    "This conversation is with my match. This conversation is where I get help." That prevents mixing up
+                    suggestions with messages actually sent.
+                </p>
+            </div>
+        </div>
+
+        <!-- Image -->
+        <div class="w-full overflow-hidden mask-[linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]">
+            <div class="w-full overflow-hidden py-10">
+                <div #phoneContainer
+                    class="phone-marquee w-full overflow-hidden cursor-grab select-none active:cursor-grabbing"
+                    (pointerdown)="startDrag($event)" (pointermove)="onDrag($event)" (pointerup)="endDrag($event)"
+                    (pointercancel)="endDrag($event)" (mouseenter)="isHovered = true" (mouseleave)="isHovered = false">
+                    <div class="phone-track flex w-max items-center gap-4">
+
+                        @for (phone of phones; track $index) {
+                        <div class="shrink-0">
+                            <img [src]="phone" [alt]="'Phone ' + ($index + 1)"
+                                class="block w-[180px] md:w-[220px] h-auto max-w-none pointer-events-none"
+                                draggable="false" />
+                        </div>
+                        }
+
+                        @for (phone of phones; track $index) {
+                        <div class="shrink-0" aria-hidden="true">
+                            <img [src]="phone" alt=""
+                                class="block w-[180px] md:w-[220px] h-auto max-w-none pointer-events-none"
+                                draggable="false" />
+                        </div>
+                        }
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="part4" class="w-[1200px] mx-auto {{keyprSectionPaddingTop}}">
+        <!-- Section Label -->
+        <div class="">
+            <span class="text-mia-pink font-[Inter] uppercase tracking-[0.2em] text-sm font-medium">
+                4. REFLECTION & TAKEAWAYS
+            </span>
+        </div>
+
+        <!-- Heading -->
+        <div class="mt-6">
+            <h1 class="font-[Poppins] text-[64px] tracking-tight font-normal">
+                What this redesign
+                <span class="text-mia-pink font-medium">
+                    taught
+                </span>
+                me
+            </h1>
+        </div>
+
+        <!-- Description -->
+        <div class="font-[Poppins] w-full text-black text-[24px] mt-15">
+            <ul class="list-disc pl-9 space-y-8">
+
+                <li>
+                    <span class="font-semibold">
+                        Timing matters more than removing features.
+                    </span>
+                    Cutting the face scan and extra photos from signup didn't mean
+                    giving up on safety or good profiles. It just meant asking for
+                    them after users had a chance to see what the app offers.
+                </li>
+
+                <li>
+                    <span class="font-semibold">
+                        Good UX isn't just about fewer steps.
+                    </span>
+                    Even a shorter flow feels long if every screen looks like a
+                    form. Small things, like cleaner cards, skippable questions,
+                    and a friendly break screen change how fast the whole thing
+                    feels.
+                </li>
+
+                <li>
+                    <span class="font-semibold">
+                        Start with trust, not rules.
+                    </span>
+                    People are happy to put in the effort when they feel like
+                    they're getting something out of it. Making the first five
+                    minutes feel easy did more for the product than forcing
+                    every detail upfront.
+                </li>
+            </ul>
+        </div>
+
+    </section>
+
+    <app-footer></app-footer>
+</div>

@@ -1,0 +1,23 @@
+.phone-marquee {
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+
+  touch-action: pan-y;
+}
+
+.phone-marquee::-webkit-scrollbar {
+  display: none;
+}
+
+.phone-track {
+  display: flex;
+  width: max-content;
+}
+
+.phone-marquee img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
